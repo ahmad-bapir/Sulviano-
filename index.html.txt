@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SULVIANO — Built Beyond Fashion</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <div class="logo">
+    SV
+  </div>
+
+  <nav>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+</header>
+
+<section class="hero">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+
+    <div class="sv-logo">
+      SV
+    </div>
+
+    <h1>SULVIANO</h1>
+
+    <p>Built Beyond Fashion.</p>
+
+    <div class="buttons">
+      <a href="#collection" class="btn primary">SHOP NOW</a>
+      <a href="#about" class="btn secondary">EXPLORE</a>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="identity">
+
+  <h2>More Than Clothing</h2>
+
+  <p>
+    SULVIANO represents silence, elegance, and identity.
+    Designed for those who stand apart without speaking loudly.
+  </p>
+
+</section>
+
+<section id="collection" class="collection">
+
+  <h2>Featured Collection</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="image"></div>
+      <h3>Oversized Tee</h3>
+      <span>$49</span>
+    </div>
+
+    <div class="card">
+      <div class="image"></div>
+      <h3>Luxury Hoodie</h3>
+      <span>$89</span>
+    </div>
+
+    <div class="card">
+      <div class="image"></div>
+      <h3>Minimal Jacket</h3>
+      <span>$120</span>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="signature">
+
+  <div class="signature-logo">
+    SV
+  </div>
+
+  <h2>Silence is Power.</h2>
+
+</section>
+
+<section id="about" class="about">
+
+  <div class="about-box">
+
+    <h2>About SULVIANO</h2>
+
+    <p>
+      Founded in Kurdistan, SULVIANO blends modern luxury
+      with minimalist streetwear.
+
+      Every piece is built with identity,
+      confidence, and timeless aesthetics.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="newsletter">
+
+  <h2>ENTER THE WORLD OF SULVIANO</h2>
+
+  <form>
+
+    <input type="email" placeholder="Your email address"/>
+
+    <button type="submit">
+      JOIN
+    </button>
+
+  </form>
+
+</section>
+
+<footer id="contact">
+
+  <div class="footer-logo">
+    SULVIANO
+  </div>
+
+  <div class="socials">
+    <a href="#">Instagram</a>
+    <a href="#">TikTok</a>
+    <a href="#">Snapchat</a>
+  </div>
+
+  <p>
+    © 2026 SULVIANO — Built Beyond Fashion.
+  </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
